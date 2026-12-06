@@ -54,6 +54,7 @@ ffmpegthumbnailer
 freepats-salamander-sf2
 fzf
 gamemode
+ggml-vulkan
 git
 github-cli
 gobuster
@@ -91,6 +92,7 @@ libpulse
 linux-cachyos
 linux-cachyos-headers
 linux-firmware
+llama-cpp
 localstack-cli-bin
 lua51
 luarocks
@@ -110,6 +112,7 @@ networkmanager
 networkmanager-openvpn
 ngrok
 niri
+nlohmann-json
 nmap
 noto-fonts
 noto-fonts-cjk
@@ -156,6 +159,7 @@ sddm-silent-theme
 sdl3_image
 seclists
 sfizz
+slack-desktop
 slurp
 smartamp
 smartmontools

@@ -16,6 +16,7 @@ rofi-power-menu
 rofi-script-to-dmenu
 sddm-silent-theme
 seclists
+slack-desktop
 smartamp
 topgrade
 ttf-ms-fonts
